@@ -1,0 +1,172 @@
+
+.hidden{
+    display:none;
+}
+
+.mission{
+    max-width:700px;
+}
+
+.mission h1{
+    color:#2B3784;
+    margin-bottom:30px;
+}
+
+.mission-box{
+ max-width:700px;
+
+    width:100%;
+
+    padding:40px;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(14px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:
+        0 0 40px rgba(0,255,255,.08);
+}
+
+.mission-box hr{
+    margin:25px 0;
+    border:none;
+    border-top:1px solid #2B3784;
+}
+
+.status-light{
+
+    width:14px;
+    height:14px;
+
+    border-radius:50%;
+
+    background:#ff2b2b;
+
+     margin:0 auto 35px auto;
+
+    animation:pulse 1.8s infinite;
+
+}
+
+@keyframes pulse{
+
+    0%{
+        opacity:1;
+        box-shadow:
+            0 0 8px #ff2b2b,
+            0 0 18px #ff2b2b,
+            0 0 35px #ff2b2b;
+    }
+
+    50%{
+        opacity:.3;
+        box-shadow:
+            0 0 4px #ff2b2b,
+            0 0 10px #ff2b2b;
+    }
+
+    100%{
+        opacity:1;
+        box-shadow:
+            0 0 8px #ff2b2b,
+            0 0 18px #ff2b2b,
+            0 0 35px #ff2b2b;
+    }
+
+}
+
+.response-buttons{
+
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+    margin-top:30px;
+
+}
+
+.response-buttons button{
+
+    width:100%;
+
+}
+
+.fade-out{
+
+    animation:fadeOut .6s forwards;
+
+}
+
+.fade-in{
+
+    animation:fadeIn .8s forwards;
+
+}
+
+@keyframes fadeOut{
+
+    from{
+        opacity:1;
+    }
+
+    to{
+        opacity:0;
+    }
+
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+    }
+
+    to{
+        opacity:1;
+    }
+
+}
+
+body{
+
+    background:
+        radial-gradient(circle at top, #16213e 0%, #0b0b0b 45%, #050505 100%);
+
+    color:white;
+
+    font-family:"Space Grotesk",sans-serif;
+
+}
+
+button{
+
+    padding:16px 42px;
+
+    border-radius:50px;
+
+    border:none;
+
+    background:linear-gradient(135deg,#d90429,#8b0000);
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 35px rgba(217,4,41,.35);
+
+}
